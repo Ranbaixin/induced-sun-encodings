@@ -1,0 +1,3 @@
+con-ron: accepted 489 declarations, 2 axioms justified by the solution Solution.ndjson (3162 declarations accepted) (--verified)
+con-ron: theorem SunCoding.inducedSunCoding justified by the solution
+con-ron: theorem SunCoding.uniformSunCoding justified by the solution
