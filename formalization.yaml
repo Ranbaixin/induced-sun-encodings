@@ -50,8 +50,15 @@ sources:
   type: paper
   authors:
   - Chinh T. Hoàng
-  relationship: background
-  note: An earlier NP-completeness result concerns unrestricted inputs. https://arxiv.org/abs/0807.0462v1
+  relationship: adapts
+  note: >-
+    We extend the existence encoding in Claim 1 (p. 5) to a different input and a
+    restricted host class. Hoàng relates existence of a k-vertex stable set to
+    existence of a sun. Here the inputs are Boolean formulas and the graphs are
+    weakly chordal. We obtain a bijection with the full set of induced sun images,
+    with uniform size in the second construction. The graph construction and proofs
+    differ. We do not formalize the source's NP-completeness theorem or claim
+    priority. https://arxiv.org/pdf/0807.0462v1#page=5
 - title: Finding shortest contractible and shortest separating cycles in embedded graphs
   type: paper
   authors:
